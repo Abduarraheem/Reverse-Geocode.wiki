@@ -2,7 +2,7 @@
 # Overview
 This page details the installation process for our Reverse Geocoding service 
 
-#System Requirements and Dependencies
+# System Requirements and Dependencies
 Our service is built in Python 3.8.5 using Flask. It was tested in both Windows and Linux environments. 
 It uses virtual environments to separate dependencies and avert potential conflicts from the host's machine.
 
@@ -16,4 +16,6 @@ Once you have your Access Token, place it in the config.py file to allow our ser
 Terms and Conditions: Mapbox bases the [pricing of their Navigation API](https://www.mapbox.com/pricing/#matching) on number of calls per month, the first 100,000 are free. 
 
 # Installation Process
-Our service runs on 
+We have provided a makefile which will create a virtual environment and install the needed python dependencies 
+run this make file using "make"
+The run.sh file will launch the flask app. 
