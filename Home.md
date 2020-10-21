@@ -6,4 +6,4 @@ Welcome to the Reverse-Geocode wiki!
 
 
 ## End User Documentation
-![](https://imgur.com/glCQZhW)
+(image of the webpage)
