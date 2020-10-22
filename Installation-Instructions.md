@@ -7,9 +7,17 @@ The provided Makefile builds our app on linux machines.
 # Mapbox API 
 Our Reverse Geocoding service is powered by Mapbox's Navigation API. To use our service, a Mapbox [Access Token](https://docs.mapbox.com/help/how-mapbox-works/access-tokens/) is required. Obtain your access token by creating an [account](https://account.mapbox.com) and [visitng this URL](https://account.mapbox.com/access-tokens/)
 
-Once you have your Access Token, place it in the config.py file to allow our service to use it. 
-
 Terms and Conditions: Mapbox bases the [pricing of their Navigation API](https://www.mapbox.com/pricing/#matching) on number of calls per month, the first 100,000 are free. 
+
+# Configuration
+We have created two methods of configuring your build with a Mapbox Access token:
+### 1. Locally with a config.ini: 
+* edit `config_template.ini` and paste in your Token.
+* rename this to `config.ini`
+* This works well for local testing and debugging from your own machine.
+
+### 2. Using the environment variables of a remote server
+* If you don't want to put your Access token in a file, you can set your remote server's Environment Variables or Config Vars to include your Mapbox Access Token, our app checks environment variables if it cannot find a `config.ini`
 
 # Installation Process
 We have provided a Makefile with several functions: 
