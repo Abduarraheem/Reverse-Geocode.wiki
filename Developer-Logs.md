@@ -5,14 +5,11 @@
 | Week 3: <br>10/12 - 10/18 | --Use A Routing API service to Get a list of turns<br>  From the GPX file <br>--Have a presentable website UI/UX <br>--Minimum Viable Product done by the end of this week                                                                         | --Improved UI/UX significantly <br>   -- added background information to website<br>     And developer contact information<br><br>--Backend now parses a JSON object returned by Mapbox to isolate <br> turn directions and supply them to the frontend <br><br>--Investigated many testing methods for verifying Mapbox generated the correct set of turns <br>   --Difference checking handled by Python Shapely Library<br>   --Testing done by plotting line geometry of original route and <br>    --Line returned by mapbox in MatPlotLib and checking for differences<br>   --Devised algorithm for correcting differences in generated route <br><br>--Switched to Mapbox's Map Matching API which generates a route accurate <br> To original input instead of an optimal path <br><br>--Completed a presentable Minimum Viable Product  |
 | Week 4:<br>10/19 - 10/23  | --Clean Up and organize GitHub Repo for presentation<br>--Host our service on an external server for public release<br>--Create an installation / build process for other developers<br>--Write documentation for installing and using our product | --Finishing touches on UI/UX <br>--Finalized a repeatable installation process using Make and Python Venv<br>--Hosted our App on Heroku <br>--Wrote documentation for developers and end users<br>--Changed Config process to allow for local config file or environment variables                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-Team Meetings:
-	Weekly progress check in Mondays
-	Meetings before class on tuesday for setting weekly progress intentions 
-	
-Overall methodology: 
+### Work Culture: 
 	While responsibilities were delegated at the beginning of the development process, work was frequently done in collaboration over Discord Voice call or the share screen feature. This helped established common ground and formalize algorithm and architecture design. These collaborative sessions substituted for in-person whiteboarding and were instrumental in completing our tasks. 
 
+### Team Meetings:
+        We had structured weekly meetings on Mondays were we reported our progress from the previous Week and discussed our progress in relation to our deadlines 
 
-	We kept an awareness of each other’s progress outside of meetings using a Discord bot which pushed notifications when commits were made to the repo.
-
-conceptual ideas and nail down algorithm design before implementation. 
+### Accountability: 
+We kept an awareness of each other’s progress outside of meetings using a Discord bot which pushed notifications when commits were made to the repo. 
