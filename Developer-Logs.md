@@ -9,7 +9,7 @@
 	While responsibilities were delegated at the beginning of the development process, work was frequently done in collaboration over Discord Voice call or the share screen feature. This helped established common ground and formalize algorithm and architecture design. These collaborative sessions substituted for in-person whiteboarding and were instrumental in completing our tasks. 
 
 ### Team Meetings:
-        We had structured weekly meetings on Mondays were we reported our progress from the previous Week and discussed our progress in relation to our deadlines 
+        We had structured weekly meetings on Mondays where we reported our progress from the previous week and discussed our progress in relation to our deadlines 
 
 ### Accountability: 
 We kept an awareness of each other’s progress outside of meetings using a Discord bot which pushed notifications when commits were made to the repo. 
