@@ -5,7 +5,7 @@ Our App was deployed and tested in Heroku, a cloud service providing Unix server
 The provided Makefile builds our app on linux machines. 
 
 # Mapbox API 
-Our Reverse Geocoding service is powered by Mapbox's Navigation API. To use our service, a Mapbox [Access Token](https://docs.mapbox.com/help/how-mapbox-works/access-tokens/) is required. Obtain your access token by creating an [account](https://account.mapbox.com) and [visitng this URL](https://account.mapbox.com/access-tokens/)
+Our Reverse Geocoding service is powered by Mapbox's Navigation API. To use our service, a Mapbox [Access Token](https://docs.mapbox.com/help/how-mapbox-works/access-tokens/) is required. Obtain your access token by creating an [account](https://account.mapbox.com) and [visiting this URL](https://account.mapbox.com/access-tokens/)
 
 Terms and Conditions: Mapbox bases the [pricing of their Navigation API](https://www.mapbox.com/pricing/#matching) on number of calls per month, the first 100,000 are free. 
 
