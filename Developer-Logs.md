@@ -6,10 +6,10 @@
 | Week 4:<br>10/19 - 10/23  | --Clean Up and organize GitHub Repo for presentation<br>--Host our service on an external server for public release<br>--Create an installation / build process for other developers<br>--Write documentation for installing and using our product | --Finishing touches on UI/UX <br>--Finalized a repeatable installation process using Make and Python Venv<br>--Hosted our App on Heroku <br>--Wrote documentation for developers and end users<br>--Changed Config process to allow for local config file or environment variables<br>--Used A mapbox map to display the route's coordinates as a line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
 ### Work Culture: 
-	While responsibilities were delegated at the beginning of the development process, work was frequently done in collaboration over Discord Voice call or the share screen feature. This helped established common ground and formalize algorithm and architecture design. These collaborative sessions substituted for in-person whiteboarding and were instrumental in completing our tasks. 
+While responsibilities were delegated at the beginning of the development process, work was frequently done in collaboration over Discord Voice call or the share screen feature. This helped established common ground and formalize algorithm and architecture design. These collaborative sessions substituted for in-person whiteboarding and were instrumental in completing our tasks. 
 
 ### Team Meetings:
-        We had structured weekly meetings on Mondays where we reported our progress from the previous week and discussed our progress in relation to our deadlines 
+We had structured weekly meetings on Mondays where we reported our progress from the previous week and discussed our progress in relation to our deadlines 
 
 ### Accountability: 
 We kept an awareness of each other’s progress outside of meetings using a Discord bot which pushed notifications when commits were made to the repo. 
