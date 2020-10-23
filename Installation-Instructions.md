@@ -1,5 +1,5 @@
 # System Requirements and Dependencies
-Our service is built in Python 3.8.5 using Flask. It was tested in both Windows and Linux environments. 
+Our service is built in Python 3.8.5 using Flask. It was tested in Linux environments. 
 It uses virtual environments to separate dependencies and avert potential conflicts from the host's machine.
 Our App was deployed and tested in Heroku, a cloud service providing Unix servers. 
 The provided Makefile builds our app on linux machines. 
