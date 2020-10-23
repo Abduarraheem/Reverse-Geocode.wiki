@@ -6,7 +6,7 @@
 [How to use our WebApp](https://github.com/Abduarraheem/Reverse-Geocode/wiki/End-User-Documentation) 
 
 ## Installation Instructions
-[For developers who want to deploy our app on a server or expand upon its functionality](https://github.com/Abduarraheem/Reverse-Geocode/wiki/Installation-Instructions)
+[For developers who want to build our app locally or deploy it on a server to expand upon its functionality](https://github.com/Abduarraheem/Reverse-Geocode/wiki/Installation-Instructions)
 
 ## Developer Logs 
 [Get an inside look into our development process](https://github.com/Abduarraheem/Reverse-Geocode/wiki/Developer-Logs)
