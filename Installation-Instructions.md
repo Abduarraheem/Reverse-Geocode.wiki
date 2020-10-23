@@ -36,3 +36,4 @@ run `make env` to create the virtual environment
 then `make run`to activate the virtual environment and run the server from your local machine 
 
 Navigate to the URL specified by your terminal to view the website!
+We have provided test files withing the `TestFiles` directory if you do not have your own GPX files to submit
