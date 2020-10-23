@@ -39,10 +39,18 @@ This is what the expected output should look like. This cue-sheet shows the turn
 
 ***
 
+### Map
+
+The map displays the route from the GPX file submitted. To zoom in on the map, put your cursor over the image and you can use the track pad to zoom in and out. Additionally you can click and drag to look at other sections of the map!
+
+![Map](https://i.imgur.com/5Pn9yPw.png) 
+
+***
+
 ### About Info
 
 The About Info explains what our project aims to do and defines some of the basic terminology related to the topic of geocoding.
-At the bottom of the about info is a link to the project specifications given to us by our Professor as this was a school project
+At the bottom of the about info is a link to the project specifications given to us by our Professor as this was a school project.
 
 ![About](https://i.imgur.com/XPJI1W4.png)
 
@@ -50,7 +58,7 @@ At the bottom of the about info is a link to the project specifications given to
 
 ### Contact Info 
 
-The contact info shows the email, personal GitHub, and LinkedIn (for those who have it at the time this was created) for all of the contributors to this project.
+The contact info shows the email, personal GitHub, and LinkedIn (for those who have it at the time this was created) for all of the contributors to this project. Simply click on the logos of the GitHub and LinkedIn to load a new webpage to our personal GitHub/LinkedIn.
 
 ![Contact](https://i.imgur.com/fFAkW90.png)
 
