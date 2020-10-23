@@ -1,31 +1,12 @@
 
 ## End User Documentation
 
-In this document, we will describe how to interact with our reverse geocode webpage and guide users through the different features.
+This page describes how to use the Reverse Geocoding website
 
-***
-
-The first thing you will see when loading the webpage is the dark mode of the webpage. Located in the top right you will see a button that changes from dark mode to the light mode and vice versa.
-
-### Dark Mode:
-![Dark Mode](https://i.imgur.com/glCQZhW.png)
-
-### Light Mode:
-![Light Mode](https://i.imgur.com/lYG8Ucb.png)
-
-***
-
-### GitHub Link
-
-Just to the left of the light/dark mode switch you will see the GitHub icon. This is a link that will take you straight to the GitHub repository for this project.
-
-![GitHub](https://i.imgur.com/9axWCsq.png)
-
-***
 
 ### Before Loading in a file
 
-This is the state of the webpage before a file is loaded. To load a file, simply click the file upload button and navigate through your file explorer for a .gpx file. After doing so the filename will be shown on the button and you can the click submit to begin processing the file.
+To load a file, simply click the file upload button and navigate through your file explorer for a .gpx file. After doing so the filename will be shown on the button and you can the click submit to begin processing the file.
 
 ![No file Chosen](https://i.imgur.com/zQWnfLT.png)
 
@@ -44,6 +25,24 @@ This is what the expected output should look like. This cue-sheet shows the turn
 The map displays the route from the GPX file submitted. To zoom in on the map, put your cursor over the image and you can use the track pad to zoom in and out. Additionally you can click and drag to look at other sections of the map!
 
 ![Map](https://i.imgur.com/5Pn9yPw.png) 
+
+***
+
+The first thing you will see when loading the webpage is the dark mode of the webpage. Located in the top right you will see a button that changes from dark mode to the light mode and vice versa.
+
+### Dark Mode:
+![Dark Mode](https://i.imgur.com/glCQZhW.png)
+
+### Light Mode:
+![Light Mode](https://i.imgur.com/lYG8Ucb.png)
+
+***
+
+### GitHub Link
+
+Just to the left of the light/dark mode switch you will see the GitHub icon. This is a link that will take you straight to the GitHub repository for this project.
+
+![GitHub](https://i.imgur.com/9axWCsq.png)
 
 ***
 
