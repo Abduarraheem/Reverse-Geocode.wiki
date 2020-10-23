@@ -34,12 +34,5 @@ To Install, download or clone our repo with `git clone https://github.com/Abduar
 Navigate to the root of the repo
 run `make env` to create the virtual environment 
 then `make run`to activate the virtual environment and run the server from your local machine 
-Green Unicorn outputs something similar to the following:
-
-`(source env/bin/activate; gunicorn app:app)
-[2020-10-23 16:44:34 -0700] [755] [INFO] Starting gunicorn 20.0.4
-[2020-10-23 16:44:34 -0700] [755] [INFO] Listening at: **http://127.0.0.1:8000** (755)
-[2020-10-23 16:44:34 -0700] [755] [INFO] Using worker: sync
-[2020-10-23 16:44:34 -0700] [758] [INFO] Booting worker with pid: 758`
 
 Navigate to the URL specified by your terminal to view the website!
