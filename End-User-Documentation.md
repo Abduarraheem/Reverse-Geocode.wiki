@@ -7,7 +7,6 @@ This page describes how to use the Reverse Geocoding website
 ### Before Loading in a file
 
 To load a file, simply click the file upload button and navigate through your file explorer for a .gpx file. After doing so the filename will be shown on the button and you can the click submit to begin processing the file.
-
 ![No file Chosen](https://i.imgur.com/zQWnfLT.png)
 
 ***
