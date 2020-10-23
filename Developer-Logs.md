@@ -15,4 +15,4 @@ We had structured weekly meetings on Mondays where we reported our progress from
 We kept an awareness of each other’s progress outside of meetings using a Discord bot which pushed notifications when commits were made to the repo. 
 
 ### Room For Improvement: 
-Given more time to improve our app, We would fix how the map renders the user's provided route. Currently, the way we are handling requests to display the route on the map has conflicts with session requests. It does not always display the route if the user tries to input multiple files in succession without refreshing the page. It is functional, but inconsistant
+Given more time to improve our app, We would fix how the map renders the user's provided route. Currently, the way we are handling requests to display the route on the map has conflicts with session requests. It does not always display the route if the user tries to input multiple files in succession without refreshing the page. It is functional, but inconsistent
